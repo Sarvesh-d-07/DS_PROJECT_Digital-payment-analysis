@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Payment Behavior Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-left"></div>
+  <div class="ambient ambient-right"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="logo-dot"></div>
+      <nav class="pill-nav">
+        <a href="#">Overview</a>
+        <a href="#">Usage</a>
+        <a href="#">Failures</a>
+        <a href="#">Insights</a>
+      </nav>
+      <button class="ghost-btn">Live Dashboard</button>
+    </header>
+
+    <section class="hero">
+      <p class="tag">Digital Payment Behavior Analysis</p>
+      <h1>Minimal dashboard for<br><span>real payment insights</span></h1>
+      <p class="subtitle">Analyze how people pay, when they transact, and why payments fail using a simple CSV-powered web app.</p>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="card">
+        <h2>Payment Method Usage</h2>
+        <canvas id="paymentMethodChart"></canvas>
+      </article>
+
+      <article class="card">
+        <h2>Time of Day Analysis</h2>
+        <canvas id="timeOfDayChart"></canvas>
+      </article>
+
+      <article class="card">
+        <h2>Failure Analysis</h2>
+        <canvas id="failureChart"></canvas>
+      </article>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="card insights-card" id="insights">
+        <h2>Auto-generated Insights</h2>
+        <ul id="insightsList"></ul>
+      </article>
+
+      <article class="card run-steps">
+        <h2>Run Instructions</h2>
+        <ol>
+          <li><code>npm install</code></li>
+          <li><code>node backend/server.js</code></li>
+          <li>Open <code>frontend/index.html</code> in browser</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

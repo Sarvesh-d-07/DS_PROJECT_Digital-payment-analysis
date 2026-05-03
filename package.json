@@ -1,0 +1,14 @@
+{
+  "name": "digital-payment-behavior-analysis",
+  "version": "1.0.0",
+  "description": "Beginner-friendly web app for digital payment behavior analysis using CSV data",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,56 @@
+payment_method,amount,time_of_day,status,failure_reason
+UPI,240,Morning,Success,None
+Card,1250,Afternoon,Success,None
+Cash,180,Evening,Success,None
+UPI,99,Night,Failed,Network Issue
+Card,760,Morning,Success,None
+UPI,540,Afternoon,Success,None
+Cash,300,Night,Success,None
+Card,120,Evening,Failed,Insufficient Balance
+UPI,430,Evening,Success,None
+UPI,85,Morning,Failed,Network Issue
+Card,2200,Afternoon,Success,None
+Cash,150,Morning,Success,None
+UPI,640,Night,Success,None
+Card,910,Evening,Success,None
+UPI,275,Afternoon,Success,None
+Cash,210,Night,Failed,Network Issue
+Card,1450,Morning,Success,None
+UPI,320,Evening,Success,None
+UPI,110,Night,Failed,Insufficient Balance
+Card,680,Afternoon,Success,None
+Cash,95,Morning,Success,None
+UPI,780,Evening,Success,None
+Card,130,Night,Failed,Network Issue
+UPI,260,Afternoon,Success,None
+Cash,340,Evening,Success,None
+Card,1710,Morning,Success,None
+UPI,150,Night,Success,None
+Cash,400,Afternoon,Success,None
+Card,520,Evening,Success,None
+UPI,90,Morning,Failed,Network Issue
+Card,2400,Night,Success,None
+Cash,130,Afternoon,Success,None
+UPI,610,Evening,Success,None
+Card,890,Morning,Success,None
+UPI,205,Night,Success,None
+Cash,175,Afternoon,Failed,Insufficient Balance
+Card,1150,Evening,Success,None
+UPI,345,Morning,Success,None
+Cash,260,Night,Success,None
+Card,95,Afternoon,Failed,Network Issue
+UPI,720,Evening,Success,None
+Card,1420,Morning,Success,None
+Cash,190,Afternoon,Success,None
+UPI,130,Night,Failed,Insufficient Balance
+Card,670,Evening,Success,None
+UPI,285,Morning,Success,None
+Cash,155,Night,Success,None
+Card,2100,Afternoon,Success,None
+UPI,410,Evening,Success,None
+Cash,220,Morning,Failed,Network Issue
+Card,350,Night,Success,None
+UPI,510,Afternoon,Success,None
+Cash,145,Evening,Success,None
+Card,780,Morning,Success,None
+UPI,100,Night,Failed,Network Issue
